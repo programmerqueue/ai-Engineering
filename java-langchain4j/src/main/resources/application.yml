@@ -1,0 +1,7 @@
+server:
+  port: ${SERVER_PORT:8081}
+spring:
+  application:
+    name: ai-engineering-langchain4j
+management:
+  endpoints.web.exposure.include: health,info,metrics,prometheus
