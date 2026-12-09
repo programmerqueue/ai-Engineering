@@ -1,0 +1,11 @@
+### LLM
+POST http://localhost:8000/api/llm/chat
+Content-Type: application/json
+
+{"text":"Explain the difference between RAG and fine-tuning."}
+
+### RAG
+POST http://localhost:8000/api/rag/ask
+Content-Type: application/json
+
+{"question":"How does RAG improve factual grounding?"}
